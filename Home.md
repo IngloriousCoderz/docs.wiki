@@ -32,7 +32,7 @@
  * [Giosk] (https://github.com/Giosk)
  * [Atrox3d] (https://github.com/Atrox3d)
  * [Sendo] (https://github.com/Sendo83)
- * Fpagno79
+ * [Fpagno79] (https://github.com/fpagno79)
  * Plameranderan
 
 ## Reference
