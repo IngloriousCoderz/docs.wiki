@@ -4,7 +4,7 @@
 
 ### Global
 
- * Best Practices - **TODO**
+ * [Best Practices] (https://github.com/IngloriousCoderz/docs/wiki/Best-Practices)
 
    * Statute - **TODO**
    * Meetings - **TODO**
@@ -37,7 +37,7 @@
 
 ## Reference
 
- * JavaScript basic concept
- * JS Framework
- * Database
- * Git
+ * [JavaScript basic concept] (https://github.com/IngloriousCoderz/docs/wiki/JavaScript-basic-concept)
+ * [JavaScript Framework] (https://github.com/IngloriousCoderz/docs/wiki/JavaScript-Framework)
+ * [Database] (https://github.com/IngloriousCoderz/docs/wiki/Database)
+ * [Git] (https://github.com/IngloriousCoderz/docs/wiki/Git)
