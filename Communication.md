@@ -18,10 +18,11 @@ This is to notify the other element that we have some urgency on the subject.
 Avoid at all cost communication in private channels. Use the team public channels namely:
 
   * __General__: For talks that could interest whole team
-  * __Tech__: Questions and talks about technical stuff
   * __Colorz__: For talks that would only interest graphic's stuff
+  * __Jobz__: Jobs proposal
   * __Reference__: Intresting links and suggestions for the reference page
   * __Random__: Everything else
+  * __Tech__: Questions and talks about technical stuff
 
 If a synchronous answer is required there are two options:
 
