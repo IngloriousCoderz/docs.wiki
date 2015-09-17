@@ -8,8 +8,8 @@
 
    * Statute - **TODO**
    * Meetings - **TODO**
-   * Communication - **TODO**
-   * Join the team - **TODO**
+   * [Communication] - (https://github.com/IngloriousCoderz/docs/wiki/Communication)
+   * Join us - **TODO**
    * Document Storage - **TODO**
 
 ### Dev team
