@@ -8,7 +8,7 @@
 
    * Statute - **TODO**
    * Meetings - **TODO**
-   * [Communication] - (https://github.com/IngloriousCoderz/docs/wiki/Communication)
+   * [Communication] (https://github.com/IngloriousCoderz/docs/wiki/Communication)
    * Join us - **TODO**
    * Document Storage - **TODO**
 
