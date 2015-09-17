@@ -8,7 +8,7 @@ Asynchronous communication should be the preferred method inside the team.
 The main method of asynchronous communication is slack.  
 Every talk in slack is assumed to be asynchronous.  
 The other side of the talk will respond when it is more suited for him.
-There is nothing wrong in _pigging_ several time the same subject.
+There is nothing wrong in _pinging_ several time the same subject.
 This is to notify the other element that we have some urgency on the subject.
 
     Rule of thumb: Ping often but don't be mad if you are not responded
