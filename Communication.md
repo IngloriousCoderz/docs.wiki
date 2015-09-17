@@ -21,6 +21,7 @@ Avoid at all cost communication in private channels. Use the team public channel
   * __Tech__: Questions and talks about technical stuff
   * __Colorz__: For talks that would only interest graphic's stuff
   * __Reference__: Intresting links and suggestions for the reference page
+  * __Random__: Everything else
 
 If a synchronous answer is required there are two options:
 
