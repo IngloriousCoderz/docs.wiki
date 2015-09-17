@@ -1,5 +1,5 @@
 ## Resume
- * Inside the team
+ * [Inside the team] (#com_internal)
  * Outside the team
 
 <a name="com_internal"/>
