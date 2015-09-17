@@ -1,4 +1,6 @@
-## Communication
+## Resume
+ * Inside the team
+ * Outside the team
 
 <a name="com_internal"/>
 ### Inside the team
